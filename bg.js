@@ -14,7 +14,7 @@
   if (!ctx) return;
 
   var W = 0, H = 0, dpr = 1, events = [], last = 0, running = true, frame = 0, nextSpawn = 0;
-  var c1 = [23, 100, 216], c2 = [16, 160, 150], dark = false;
+  var c1 = [42, 90, 143], c2 = [63, 143, 134], dark = false;
   var SLOW = still ? 1.6 : 1;
   var LIFE = 16000 * SLOW;               // one calm event at a time
 
@@ -28,7 +28,7 @@
     var cs = getComputedStyle(document.documentElement);
     dark = (cs.getPropertyValue("color-scheme") || "").indexOf("dark") >= 0;
     c1 = hex(cs.getPropertyValue("--accent"), c1);
-    c2 = dark ? [94, 214, 196] : [16, 160, 150];
+    c2 = dark ? [143, 207, 196] : [63, 143, 134];
   }
   function rgba(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + Math.max(0, a).toFixed(3) + ")"; }
   function rnd(a, b) { return a + Math.random() * (b - a); }

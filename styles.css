@@ -1,47 +1,48 @@
 /* Bing Fan — academic homepage
-   Layout: fixed slim top bar, one centered 880px column; Inter; warm neutrals; light/dark tokens. */
+   Layout: fixed slim top bar, one centered 880px column; Inter; warm muted palette; light/dark tokens. */
 :root {
-  --bg: #fafaf7;
-  --fg: #16171a;
-  --body: #3a3c41;
-  --muted: #74767c;
-  --subtle: #a7a8ac;
-  --border: #e7e6e1;
-  --surface: #f1f0ec;
-  --link: #1764d8;
-  --link-h: #0f4fb0;
-  --accent: #1764d8;
-  --nav-bg: rgba(250, 250, 247, 0.88);
-  --mark: rgba(245, 185, 10, 0.26);
-  --status-bg: #eef5ff;
-  --status-bd: #c9dcfb;
-  --gold: #c08a00;
-  --green: #22a05a;
-  --t-paper: #1764d8; --t-award: #b07800; --t-position: #2b8a3e; --t-service: #c2490f;
-  --shadow-sm: 0 1px 2px rgba(30, 28, 24, 0.06);
-  --shadow-md: 0 6px 16px rgba(30, 28, 24, 0.09);
-  --shadow-lg: 0 14px 34px rgba(30, 28, 24, 0.14);
+  --bg: #f7f5f0;
+  --fg: #2b2a26;
+  --body: #46433d;
+  --muted: #77726a;
+  --subtle: #a39e95;
+  --border: #e4e0d7;
+  --surface: #efece5;
+  --link: #2a5a8f;
+  --link-h: #1d4470;
+  --accent: #2a5a8f;
+  --nav-bg: rgba(247, 245, 240, 0.88);
+  --mark: rgba(214, 170, 60, 0.34);
+  --status-bg: #edf0f3;
+  --status-bd: #d6dde6;
+  --gold: #a8812a;
+  --green: #4c9a6a;
+  --t-paper: #2a5a8f; --t-award: #977224; --t-position: #3d7d55; --t-service: #9a5a3a;
+  --shadow-sm: 0 1px 2px rgba(43, 42, 38, 0.05);
+  --shadow-md: 0 4px 12px rgba(43, 42, 38, 0.07);
+  --shadow-lg: 0 8px 22px rgba(43, 42, 38, 0.09);
   --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --serif: var(--font);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #111213; --fg: #ececec; --body: #bdbec1; --muted: #8b8d91; --subtle: #5c5e62;
-    --border: #27292c; --surface: #1a1b1d; --link: #8ab4ff; --link-h: #b8d1ff; --accent: #8ab4ff;
-    --nav-bg: rgba(17, 18, 19, 0.88); --mark: rgba(138, 180, 255, 0.2);
-    --status-bg: #14223a; --status-bd: #24406b; --gold: #f2c14e; --green: #4ade80;
-    --t-paper: #8ab4ff; --t-award: #f2c14e; --t-position: #69db7c; --t-service: #ffa94d;
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4); --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45); --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.55);
+    --bg: #1c1b18; --fg: #ebe7df; --body: #c9c4ba; --muted: #9a948a; --subtle: #69645c;
+    --border: #34322c; --surface: #24231f; --link: #9cb9dd; --link-h: #c0d4ee; --accent: #9cb9dd;
+    --nav-bg: rgba(28, 27, 24, 0.88); --mark: rgba(214, 178, 94, 0.3);
+    --status-bg: #22262c; --status-bd: #343d4a; --gold: #d6b25e; --green: #7cc79a;
+    --t-paper: #9cb9dd; --t-award: #d6b25e; --t-position: #8fcfa5; --t-service: #e0a27f;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35); --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4); --shadow-lg: 0 8px 22px rgba(0, 0, 0, 0.45);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #111213; --fg: #ececec; --body: #bdbec1; --muted: #8b8d91; --subtle: #5c5e62;
-  --border: #27292c; --surface: #1a1b1d; --link: #8ab4ff; --link-h: #b8d1ff; --accent: #8ab4ff;
-  --nav-bg: rgba(17, 18, 19, 0.88); --mark: rgba(138, 180, 255, 0.2);
-  --status-bg: #14223a; --status-bd: #24406b; --gold: #f2c14e; --green: #4ade80;
-  --t-paper: #8ab4ff; --t-award: #f2c14e; --t-position: #69db7c; --t-service: #ffa94d;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4); --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45); --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.55);
+  --bg: #1c1b18; --fg: #ebe7df; --body: #c9c4ba; --muted: #9a948a; --subtle: #69645c;
+  --border: #34322c; --surface: #24231f; --link: #9cb9dd; --link-h: #c0d4ee; --accent: #9cb9dd;
+  --nav-bg: rgba(28, 27, 24, 0.88); --mark: rgba(214, 178, 94, 0.3);
+  --status-bg: #22262c; --status-bd: #343d4a; --gold: #d6b25e; --green: #7cc79a;
+  --t-paper: #9cb9dd; --t-award: #d6b25e; --t-position: #8fcfa5; --t-service: #e0a27f;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35); --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4); --shadow-lg: 0 8px 22px rgba(0, 0, 0, 0.45);
   color-scheme: dark;
 }
 
@@ -93,7 +94,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
   justify-content: space-between;
   gap: 12px;
 }
-.brand { font-size: 14px; font-weight: 600; color: var(--fg); letter-spacing: -0.01em; white-space: nowrap; }
+.brand { font-family: var(--serif); font-size: 14px; font-weight: 600; color: var(--fg); letter-spacing: -0.01em; white-space: nowrap; }
 .brand:hover { color: var(--accent); text-decoration: none; }
 .topbar-actions { display: flex; align-items: center; gap: 8px; }
 .topnav { display: flex; gap: 16px; margin-right: 8px; }
@@ -150,7 +151,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
 .social-icons a:hover { color: var(--fg); transform: translateY(-2px); }
 .social-icons .ic { width: 19px; height: 19px; }
 .hero-text { flex: 1; min-width: 0; }
-.hero h1 { font-size: 30px; font-weight: 700; color: var(--fg); letter-spacing: -0.02em; line-height: 1.15; }
+.hero h1 { font-family: var(--serif); font-size: 30px; font-weight: 700; color: var(--fg); letter-spacing: -0.02em; line-height: 1.15; }
 .hero h1 small { font-size: 0.55em; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-left: 4px; }
 .role { margin: 6px 0 16px; font-size: 14px; font-weight: 500; color: var(--accent); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 .role .sep { color: var(--subtle); }
@@ -176,7 +177,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
   flex-shrink: 0;
   border-radius: 50%;
   background: var(--green);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--green) 25%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--green) 18%, transparent);
   animation: pulse 2.4s ease-in-out infinite;
 }
 @keyframes pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--green) 8%, transparent); } }
@@ -218,7 +219,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
   border-radius: 2px;
   background: var(--accent);
 }
-.section-label { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--fg); }
+.section-label { display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 14px; font-weight: 600; color: var(--fg); }
 .sh-ic { color: var(--accent); width: 14px; height: 14px; }
 .section-link { font-size: 12px; color: var(--muted); }
 .section-link:hover { color: var(--fg); text-decoration: none; }
@@ -288,7 +289,6 @@ a:hover { color: var(--link-h); text-decoration: underline; }
 .award-year { font-size: 12.5px; color: var(--subtle); font-variant-numeric: tabular-nums; }
 
 /* ── Papers ── */
-.note { font-size: 12.5px; color: var(--muted); margin: -6px 0 6px; }
 .papers.collapsed .paper:nth-child(n+7) { display: none; }
 .paper {
   display: grid;
@@ -300,14 +300,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
 }
 .paper:first-child { border-top: none; padding-top: 6px; }
 .paper-body { min-width: 0; }
-.paper-title { font-size: 15.5px; font-weight: 600; color: var(--fg); line-height: 1.42; letter-spacing: -0.01em; margin-bottom: 6px; text-wrap: balance; }
-.title-hl {
-  background: var(--mark);
-  border-radius: 4px;
-  padding: 1px 5px;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
+.paper-title { font-family: var(--serif); font-size: 15.5px; font-weight: 600; color: var(--fg); line-height: 1.42; letter-spacing: -0.01em; margin-bottom: 6px; text-wrap: balance; }
 .insight { font-size: 13.5px; color: var(--muted); font-style: italic; line-height: 1.6; margin-bottom: 7px; text-wrap: pretty; }
 .authors { font-size: 13px; color: var(--muted); line-height: 1.55; margin-bottom: 9px; }
 .authors strong { color: var(--body); }
@@ -386,7 +379,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
 .svc-role { color: var(--fg); font-weight: 600; }
 
 /* ── Research page ── */
-.page-title { font-size: 28px; font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
+.page-title { font-family: var(--serif); font-size: 28px; font-weight: 700; color: var(--fg); letter-spacing: -0.02em; }
 .lead { margin-top: 6px; color: var(--muted); }
 .project .bio { font-size: 15px; }
 .proj-hl li { font-size: 14px; margin-top: 4px; }
