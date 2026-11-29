@@ -442,3 +442,13 @@ a:hover { color: var(--link-h); text-decoration: underline; }
 .social-icons a[data-tip]:hover::after,
 .social-icons a[data-tip]:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
 .social-icons a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* ── News + Honors row: News column takes the Honors column's height and scrolls ── */
+.news-row { align-items: stretch; }
+.news-row > section { display: flex; flex-direction: column; min-width: 0; }
+.news-box { position: relative; flex: 1; min-height: 240px; }
+.news-box .news { position: absolute; inset: 0; max-height: none; }
+@media (max-width: 860px) {
+  .news-box { min-height: 0; }
+  .news-box .news { position: static; }
+}
