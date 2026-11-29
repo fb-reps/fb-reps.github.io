@@ -446,9 +446,38 @@ a:hover { color: var(--link-h); text-decoration: underline; }
 /* ── News + Honors row: News column takes the Honors column's height and scrolls ── */
 .news-row { align-items: stretch; }
 .news-row > section { display: flex; flex-direction: column; min-width: 0; }
-.news-box { position: relative; flex: 1; min-height: 240px; }
+.news-box { position: relative; flex: 1; min-height: 0; }
 .news-box .news { position: absolute; inset: 0; max-height: none; }
 @media (max-width: 860px) {
   .news-box { min-height: 0; }
   .news-box .news { position: static; }
 }
+
+/* ── Quick links: icon-only row under the social icons, muted until hovered ── */
+.quick-block {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px 10px 10px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+}
+.ql-note { margin: 0 0 8px; font-size: 10px; line-height: 1.3; color: var(--subtle); text-align: center; letter-spacing: 0.02em; }
+.quick-icons { gap: 13px; }
+.quick-icons img {
+  width: 16px;
+  height: 16px;
+  display: block;
+  border-radius: 4px;
+  filter: grayscale(0.75) saturate(0.8);
+  opacity: 0.62;
+  transition: filter 0.15s, opacity 0.15s;
+}
+.quick-icons a:hover img, .quick-icons a:focus-visible img { filter: none; opacity: 1; }
+@media (max-width: 680px) { .quick-block { display: none; } }
+
+/* Service rows: keep the role on one line, wrap venues only between names */
+.svc li { grid-template-columns: max-content 1fr; column-gap: 18px; }
+.svc-role { white-space: nowrap; }
+.nw { white-space: nowrap; }
+@media (max-width: 680px) { .svc li { grid-template-columns: 1fr; } }
