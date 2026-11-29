@@ -197,6 +197,9 @@ a:hover { color: var(--link-h); text-decoration: underline; }
   white-space: nowrap;
 }
 .cv-btn:hover { color: var(--bg); text-decoration: none; filter: brightness(1.08); }
+.status > .status-btns { flex: none; display: flex; gap: 8px; }
+.cv-btn.ghost { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent); }
+.cv-btn.ghost:hover { color: var(--bg); background: var(--accent); filter: none; }
 
 /* ── Section header ── */
 .section-header {
@@ -405,6 +408,7 @@ a:hover { color: var(--link-h); text-decoration: underline; }
   .hero-photo { width: 104px; }
   .social-icons { justify-content: flex-start; }
   .status { flex-wrap: wrap; }
+  .status > .status-btns { width: 100%; padding-left: 22px; }
   .paper { grid-template-columns: 1fr; gap: 12px; }
   .paper-media { grid-row: 1; width: 100%; height: 190px; }
   .svc li { grid-template-columns: 1fr; gap: 0; }
